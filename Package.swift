@@ -25,11 +25,11 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/swiftlang/swift-syntax.git",
-            from: "602.0.0" // Keep aligned with SwiftSyntaxSugar's swift-syntax version
+            "600.0.0"..<"605.0.0"
         ),
         .package(
             url: "https://github.com/fetch-rewards/SwiftSyntaxSugar.git",
-            exact: "0.1.2"
+            "0.1.2"..<"0.2.0"
         ),
     ],
     targets: [
