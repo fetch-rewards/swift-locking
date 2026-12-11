@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 This project adheres to [Semantic Versioning](https://semver.org).
 
+## 🚀 [Version 0.3.0](https://github.com/fetch-rewards/swift-locking/releases/tag/0.3.0) - December 11, 2026 ([Full Changelog](https://github.com/fetch-rewards/swift-locking/compare/0.2.1...0.3.0))
+
+### 📦 Dependencies
+
+- Support a range of swift-syntax versions ([#43](https://github.com/fetch-rewards/swift-locking/pull/43))
+
 ## 🚀 [Version 0.2.1](https://github.com/fetch-rewards/swift-locking/releases/tag/0.2.1) - October 27, 2025 ([Full Changelog](https://github.com/fetch-rewards/swift-locking/compare/0.2.0...0.2.1))
 
 ### 📝 Documentation
