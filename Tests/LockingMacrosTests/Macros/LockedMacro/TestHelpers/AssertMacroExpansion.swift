@@ -1,7 +1,7 @@
 //
 //  AssertMacroExpansion.swift
 //
-//  Copyright © 2025 Fetch.
+//  Copyright © 2026 Fetch.
 //
 
 // Macro implementations build for the host, so the corresponding module is not
